@@ -20,12 +20,6 @@ processes, memory, network sockets, and persistence, then turns the evidence
 into risk-scored findings with MITRE ATT&CK tags. WPF dashboard, CLI, service,
 and 155 xUnit tests.
 
-### [Stratus](https://github.com/achryrn/stratus)
-
-A minimalist browser built on the Firefox engine through the Floorp overlay.
-Privacy controls, per-mode DNS and VPN routing, network activity views, and a
-release pipeline for Windows. TypeScript and MPL 2.0.
-
 ### [bewok-minecraft-bot](https://github.com/achryrn/bewok-minecraft-bot)
 
 A Mineflayer bot that plans, executes, and reflects on tasks in an offline
@@ -40,6 +34,8 @@ cases and the reason for each failure.
 
 ## More
 
+- Stratus, a private Firefox-based browser built on the Floorp overlay. The
+  repository is not public yet.
 - [daily-backup-software](https://github.com/achryrn/daily-backup-software) -
   PySide6 backup manager with job history, checksums, and local targets.
 - [system-report](https://github.com/achryrn/system-report) - cross-platform
