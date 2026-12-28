@@ -13,12 +13,13 @@ credentials, employee identities, and running technologies, then correlates
 the evidence into a risk score and a report. Python, FastAPI, React, SQLite,
 and STIX 2.1 output.
 
-### [Sentinel](https://github.com/achryrn/sentinel)
+### [Monitorach](https://github.com/achryrn/Monitorach)
 
-A read-only Windows endpoint scanner in C# and .NET 10. It inspects files,
-processes, memory, network sockets, and persistence, then turns the evidence
-into risk-scored findings with MITRE ATT&CK tags. WPF dashboard, CLI, service,
-and 155 xUnit tests.
+NetGuard Control Panel, a Windows privacy, telemetry, and hardware control
+panel in Rust and Tauri. A privileged daemon collects ETW, PDH, and hardware
+data and serves a Tauri v2 and Svelte 5 desktop UI over a restricted Named
+Pipe. The user-mode build works today; kernel drivers and the lab gate are
+open items listed in the README.
 
 ### [bewok-minecraft-bot](https://github.com/achryrn/bewok-minecraft-bot)
 
@@ -46,8 +47,8 @@ cases and the reason for each failure.
 ## Stack
 
 Python, C#, TypeScript, JavaScript, Rust, SQL, Bash, PowerShell. FastAPI,
-SQLAlchemy, PySide6, WPF, .NET, React, Flask, llama.cpp, Docker, Nginx,
-Cloudflare Tunnel, and Tailscale.
+SQLAlchemy, PySide6, WPF, .NET, React, Svelte, Tauri, Flask, llama.cpp,
+Docker, Nginx, Cloudflare Tunnel, and Tailscale.
 
 ## How I work
 
