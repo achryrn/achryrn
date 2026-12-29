@@ -21,12 +21,6 @@ data and serves a Tauri v2 and Svelte 5 desktop UI over a restricted Named
 Pipe. The user-mode build works today; kernel drivers and the lab gate are
 open items listed in the README.
 
-### [bewok-minecraft-bot](https://github.com/achryrn/bewok-minecraft-bot)
-
-A Mineflayer bot that plans, executes, and reflects on tasks in an offline
-Minecraft server. It mines, builds, fights, follows, and remembers what went
-wrong. JavaScript, 288 tests, CI on Node 20, 22, and 24.
-
 ### [agent-lab](https://github.com/achryrn/agent-lab)
 
 A small-model lab: QLoRA training on free Kaggle T4 GPUs, a tool-calling agent
@@ -35,8 +29,6 @@ cases and the reason for each failure.
 
 ## More
 
-- Stratus, a private Firefox-based browser built on the Floorp overlay. The
-  repository is not public yet.
 - [daily-backup-software](https://github.com/achryrn/daily-backup-software) -
   PySide6 backup manager with job history, checksums, and local targets.
 - [system-report](https://github.com/achryrn/system-report) - cross-platform
